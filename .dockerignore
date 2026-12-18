@@ -1,0 +1,32 @@
+
+# Git files
+.git/
+.gitignore
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter files
+.ipynb_checkpoints/
+*.ipynb
+
+# Generated vector database
+chroma_db/
+
+# Runtime logs
+logs/*.jsonl
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
