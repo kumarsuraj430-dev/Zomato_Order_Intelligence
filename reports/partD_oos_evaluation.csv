@@ -1,0 +1,9 @@
+question,type,refused,response
+Can I schedule a weekly recurring food delivery?,near_domain,True,I don't have information about that.
+Can I change my order after the restaurant accepts it?,near_domain,True,I don't have information about that.
+Do customers earn loyalty points for restaurant reviews?,near_domain,True,I don't have information about that.
+Can I subscribe to a monthly meal plan?,near_domain,True,I don't have information about that.
+What is the capital of Japan?,far_domain,True,I don't have information about that.
+How can I renew my passport?,far_domain,True,I don't have information about that.
+Explain the concept of quantum entanglement.,far_domain,True,I don't have information about that.
+How do I repair a bicycle chain?,far_domain,True,I don't have information about that.

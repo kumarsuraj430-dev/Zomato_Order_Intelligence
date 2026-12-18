@@ -1,0 +1,125 @@
+file,file_type,field,privacy_classification,recommended_decision,reason
+anomaly_truth.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+cleaned_orders.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+cleaned_orders.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+cleaned_orders.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+cleaned_orders.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+cleaned_orders.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+cleaned_orders.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+cleaned_orders.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+cleaned_orders.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+cleaned_orders.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+customers.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+customers.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+customers.csv,CSV,monthly_orders,Quasi-identifier / behavioural attribute,Aggregate where possible,Customer behaviour may contribute to profiling when linked to an identifier.
+customers.csv,CSV,avg_order_value_inr,Quasi-identifier / financial behaviour,Restrict access; aggregate where possible,Describes customer spending behaviour.
+customers.csv,CSV,promo_share,Behavioural attribute,Retain; restrict linked access,Describes promotional usage behaviour.
+customers.csv,CSV,late_night_share,Behavioural attribute,Retain; restrict linked access,Describes ordering-time behaviour.
+golden_set.json,JSON,expected_doc_id,Document identifier,Retain,References an expected policy document.
+golden_set.json,JSON,question,Free text — potentially sensitive,Review and redact before external sharing,Questions may contain personal or account information.
+help_center.json,JSON,doc_id,Document identifier,Retain,"Identifies a policy document, not an individual."
+help_center.json,JSON,text,Free text — potentially sensitive,Review and redact before external sharing,Support text may contain personal details even when generated examples are used.
+interactions.csv,CSV,user_id,Pseudonymous personal identifier,Restrict access,Can link multiple interactions to a user.
+interactions.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+interactions.csv,CSV,rating,Non-identifying business attribute,Retain,Restaurant rating; not an individual identifier.
+oos_questions.json,JSON,question,Free text — potentially sensitive,Review and redact before external sharing,Questions may contain personal or account information.
+oos_questions.json,JSON,type,Non-identifying metadata,Retain,Describes the question category.
+orders.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+orders.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+orders.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+orders.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+orders.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+orders.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+orders.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+orders.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+orders.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+restaurants.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+restaurants.csv,CSV,cuisine,Non-identifying business attribute,Retain,Describes restaurant cuisine.
+restaurants.csv,CSV,rating,Non-identifying business attribute,Retain,Restaurant rating; not an individual identifier.
+restaurants.csv,CSV,avg_prep_min,Non-identifying operational attribute,Retain,Restaurant preparation-time statistic.
+restaurants.csv,CSV,price_tier,Non-identifying business attribute,Retain,Broad restaurant price classification.
+test.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+test.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+test.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+test.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+test.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+test.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+test.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+test.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test.csv,CSV,is_value_outlier,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+test_imputed.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+test_imputed.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+test_imputed.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+test_imputed.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+test_imputed.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+test_imputed.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+test_imputed.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+test_imputed.csv,CSV,is_value_outlier,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+tickets.csv,CSV,ticket_id,Pseudonymous transaction identifier,Restrict access,Can link support tickets to individual records.
+tickets.csv,CSV,text,Free text — potentially sensitive,Review and redact before external sharing,Support text may contain personal details even when generated examples are used.
+tickets.csv,CSV,category,Non-identifying metadata,Retain,Describes a ticket or support category.
+train.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+train.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+train.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+train.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+train.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+train.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+train.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+train.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train.csv,CSV,is_value_outlier,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,order_id,Pseudonymous transaction identifier,Restrict access,Can link records belonging to the same order.
+train_imputed.csv,CSV,customer_id,Pseudonymous personal identifier,Restrict access,Can link multiple orders to a customer.
+train_imputed.csv,CSV,restaurant_id,Business identifier,Retain with access control,Identifies a restaurant and can link operational records.
+train_imputed.csv,CSV,order_ts,Quasi-identifier,Retain at required precision,Timestamp can contribute to re-identification when combined with other fields.
+train_imputed.csv,CSV,city,Quasi-identifier,Retain; monitor combinations,Geographic information can narrow down an individual's location.
+train_imputed.csv,CSV,items,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,order_value_inr,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,distance_km,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,prep_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,rider_load,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,weather,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+train_imputed.csv,CSV,payment_mode,Operational categorical attribute,Retain for approved analytics,Describes order conditions or payment category.
+train_imputed.csv,CSV,promo_used,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,delivery_time_min,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,cancelled,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,refund_issued,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.
+train_imputed.csv,CSV,is_value_outlier,Operational / non-identifying attribute,Retain for approved analytics,Useful for model training and operations; avoid unnecessary linkage.

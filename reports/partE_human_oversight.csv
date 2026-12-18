@@ -1,0 +1,4 @@
+risk_band,probability_range,action,orders,orders_per_1000,actual_cancellations,observed_cancellation_rate
+Low,< 0.09,No special action,1901,794.732441471572,59,0.03103629668595476
+Medium,0.09 to < 0.50,Proactive confirmation,477,199.41471571906357,88,0.18448637316561844
+High,>= 0.50,Human review / call,14,5.852842809364548,10,0.7142857142857143

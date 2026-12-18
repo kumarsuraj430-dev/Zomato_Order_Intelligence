@@ -1,0 +1,4 @@
+{
+    "similarity_threshold": 0.3,
+    "selection_reason": "Accepts all 16 golden questions; some near-domain out-of-scope questions may also pass."
+}

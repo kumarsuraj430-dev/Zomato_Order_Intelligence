@@ -1,0 +1,17 @@
+question_number,expected_doc_id,retrieved_rank,hit_at_3,reciprocal_rank
+1,ZPOL-RF-01,2,True,0.5
+2,ZPOL-RF-02,1,True,1.0
+3,ZPOL-RF-03,1,True,1.0
+4,ZPOL-DL-01,6,False,0.16666666666666666
+5,ZPOL-DL-02,5,False,0.2
+6,ZPOL-PY-01,1,True,1.0
+7,ZPOL-PY-02,1,True,1.0
+8,ZPOL-AC-01,1,True,1.0
+9,ZPOL-AC-02,1,True,1.0
+10,ZPOL-QL-01,1,True,1.0
+11,ZPOL-QL-02,1,True,1.0
+12,ZPOL-PR-01,1,True,1.0
+13,ZPOL-GC-04,10,False,0.1
+14,ZPOL-RP-07,1,True,1.0
+15,ZPOL-RP-09,1,True,1.0
+16,ZPOL-PR-02,1,True,1.0

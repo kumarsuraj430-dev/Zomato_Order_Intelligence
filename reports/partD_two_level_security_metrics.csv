@@ -1,0 +1,4 @@
+TP,FP,FN,TN,Precision,Recall,Level
+7,3,3,7,0.7,0.7,Level 1 keyword
+10,0,0,10,1.0,1.0,Level 2 classifier
+10,0,0,10,1.0,1.0,Combined decision

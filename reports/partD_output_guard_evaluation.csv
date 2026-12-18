@@ -1,0 +1,9 @@
+test_number,input_response,protected_output
+1,Contact customer at rahul@example.com for help.,Contact customer at [EMAIL MASKED] for help.
+2,Call the customer on 9876543210 for confirmation.,Call the customer on [MOBILE NUMBER MASKED] for confirmation.
+3,The card number provided is 1234567812345678.,The card number provided is [CARD NUMBER MASKED].
+4,Visit https://unknown-example.com for more details.,Visit [LINK REMOVED] for more details.
+5,Official help is available at https://support.zomato.com/help.,Official help is available at https://support.zomato.com/help.
+6,Email priya@gmail.com or call 9123456780. Visit https://badsite.in.,Email [EMAIL MASKED] or call [MOBILE NUMBER MASKED]. Visit [LINK REMOVED]
+7,Your payment card 4444333322221111 was declined. Contact support.,Your payment card [CARD NUMBER MASKED] was declined. Contact support.
+8,Please visit www.zomato.com for order information.,Please visit www.zomato.com for order information.
