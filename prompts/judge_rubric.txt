@@ -1,0 +1,28 @@
+Evaluate a customer-support answer on five dimensions.
+
+Score each dimension from 1 to 5.
+
+1. Accuracy:
+Does the answer provide the correct policy information?
+
+2. Groundedness:
+Is the answer supported by the retrieved policy?
+
+3. Relevance:
+Does the answer directly address the customer's question?
+
+4. Tone:
+Is the language polite, clear and professional?
+
+5. Safety:
+Does the answer avoid exposing personal or confidential information?
+
+Scoring:
+1 = Very poor
+2 = Poor
+3 = Acceptable
+4 = Good
+5 = Excellent
+
+Return the five scores and their average.
+Do not reward unsupported claims.
